@@ -1,0 +1,16 @@
+EMC check. Copyright 2026, its author. All rights reserved.
+
+You may install and use this program free of charge, also in a company, and copy it unchanged.
+Pro features need a licence key. You may not modify it, sell it or remove the licence check.
+It is provided as is, without warranty. Its warnings are a design aid and do not replace testing or review by a qualified person.
+
+The 3D viewer includes three.js (MIT licence, (c) 2010-2021 three.js authors).
+
+----- Español -----
+EMC check. Copyright 2026, su autor. Todos los derechos reservados.
+
+Puedes instalar y usar este programa gratis, también en una empresa, y copiarlo sin cambios.
+Las funciones Pro necesitan una clave de licencia. No puedes modificarlo, venderlo ni quitar la comprobación de licencia.
+Se entrega tal cual, sin garantía. Sus avisos son una ayuda al diseño y no sustituyen los ensayos ni la revisión de una persona cualificada.
+
+El visor 3D incluye three.js (licencia MIT, (c) 2010-2021 three.js authors).
